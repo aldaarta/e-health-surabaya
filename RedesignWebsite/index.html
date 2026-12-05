@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Health Surabaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#beranda" class="logo">
+        <span class="logo-icon">✚</span>
+        <span><b>e-Health Surabaya</b><small>Dinas Kesehatan Kota Surabaya</small></span>
+    </a>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#antrean">Daftar Antrean</a>
+        <a href="#katalog">Katalog Faskes</a>
+        <a href="#cek">Cek Antrean</a>
+        <a href="#panduan">Panduan & Tarif</a>
+        <a href="#layanan">Layanan Lain</a>
+    </nav>
+
+    <a href="#pendaftaran" class="btn-primary">Daftar Online</a>
+</header>
+
+<!-- BERANDA -->
+<section class="container" id="beranda">
+    <div class="breadcrumb">Beranda / Pelayanan Kesehatan</div>
+
+    <h1>Pilih Jenis Layanan Kesehatan</h1>
+    <p class="subtitle">
+        Temukan layanan kesehatan dan fasilitas kesehatan yang tersedia
+        di Kota Surabaya.
+    </p>
+
+    <div class="grid three">
+        <div class="service-card active">
+            <span class="icon">▣</span>
+            <h3>Pendaftaran Rumah Sakit (RSUD)</h3>
+            <p>Daftarkan diri untuk mendapatkan pelayanan kesehatan di RSUD.</p>
+            <a href="#pendaftaran" class="btn-primary">Mulai Pendaftaran →</a>
+        </div>
+
+        <div class="service-card">
+            <span class="icon">♧</span>
+            <h3>Pendaftaran Puskesmas</h3>
+            <p>Akses pendaftaran pelayanan kesehatan di puskesmas.</p>
+            <a href="#pendaftaran" class="btn-outline">Mulai Pendaftaran →</a>
+        </div>
+
+        <div class="service-card">
+            <span class="icon">✚</span>
+            <h3>Layanan Kesehatan Lainnya</h3>
+            <p>Informasi layanan kesehatan tambahan untuk masyarakat.</p>
+            <a href="#layanan" class="btn-outline">Info Selengkapnya →</a>
+        </div>
+    </div>
+
+    <div class="notice">
+        <b>ⓘ Informasi Layanan</b>
+        <p>Pastikan data diri dan persyaratan sudah disiapkan sebelum melakukan pendaftaran.</p>
+    </div>
+</section>
+
+<!-- KATALOG FASILITAS -->
+<section class="container section" id="katalog">
+    <div class="breadcrumb">Beranda / Katalog Rumah Sakit</div>
+    <h1>Katalog Rumah Sakit & Puskesmas Kota Surabaya</h1>
+    <p class="subtitle">Temukan fasilitas kesehatan sesuai kebutuhan pelayanan Anda.</p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Cari RSUD, Puskesmas, atau fasilitas kesehatan...">
+        <button class="btn-primary">Cari</button>
+    </div>
+
+    <h2>Rumah Sakit Umum Daerah (RSUD)</h2>
+    <div class="grid three">
+        <div class="facility-card">
+            <span class="tag">● Tersedia</span>
+            <h3>RSUD dr. M. Soewandhie</h3>
+            <p>Jl. Tambak Rejo No. 45, Surabaya</p>
+            <a href="#poli" class="btn-primary">Lihat Rumah Sakit →</a>
+        </div>
+
+        <div class="facility-card">
+            <span class="tag">● Tersedia</span>
+            <h3>RSUD Bhakti Dharma Husada</h3>
+            <p>Surabaya Barat, Kota Surabaya</p>
+            <a href="#poli" class="btn-primary">Lihat Rumah Sakit →</a>
+        </div>
+
+        <div class="facility-card">
+            <span class="tag">● Tersedia</span>
+            <h3>RSUD Eka Candrarini</h3>
+            <p>Kota Surabaya</p>
+            <a href="#poli" class="btn-primary">Lihat Rumah Sakit →</a>
+        </div>
+    </div>
+
+    <h2>Puskesmas Kota Surabaya</h2>
+    <div class="grid three">
+        <div class="facility-card">
+            <h3>Puskesmas Dr. Soetomo</h3>
+            <p>Pusat Kota Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+
+        <div class="facility-card">
+            <h3>Puskesmas Gundi</h3>
+            <p>Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+
+        <div class="facility-card">
+            <h3>Puskesmas Ketabang</h3>
+            <p>Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+
+        <div class="facility-card">
+            <h3>Puskesmas Tambakrejo</h3>
+            <p>Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+
+        <div class="facility-card">
+            <h3>Puskesmas Kedungdoro</h3>
+            <p>Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+
+        <div class="facility-card">
+            <h3>Puskesmas Jagir</h3>
+            <p>Surabaya</p>
+            <a href="#pendaftaran" class="btn-outline">Pilih Puskesmas →</a>
+        </div>
+    </div>
+</section>
+
+<!-- DETAIL RSUD DAN POLI -->
+<section class="container section" id="poli">
+    <div class="breadcrumb">Beranda / Katalog Faskes / RSUD</div>
+    <h1>RSUD dr. M. Soewandhie</h1>
+    <p class="subtitle">Informasi fasilitas kesehatan dan layanan poli yang tersedia.</p>
+
+    <div class="info-grid">
+        <div><b>Nama Fasilitas</b><p>RSUD dr. M. Soewandhie</p></div>
+        <div><b>Jenis Fasilitas</b><p>Rumah Sakit Umum Daerah</p></div>
+        <div><b>Status</b><p class="tag">● Aktif</p></div>
+    </div>
+
+    <h2>Daftar Poli & Klinik Tersedia</h2>
+    <div class="grid three">
+        <div class="facility-card"><h3>Poli Penyakit Dalam</h3><p>Pelayanan penyakit dalam</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Jantung</h3><p>Pelayanan kesehatan jantung</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Anak & Tumbuh Kembang</h3><p>Pelayanan kesehatan anak</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Mata</h3><p>Pemeriksaan kesehatan mata</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Gigi & Mulut</h3><p>Pelayanan kesehatan gigi</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Bedah Orthopedi</h3><p>Pelayanan kesehatan tulang</p><a href="#pendaftaran" class="btn-outline">Pilih Poli</a></div>
+    </div>
+</section>
+
+<!-- INFORMASI LAYANAN -->
+<section class="container section" id="panduan">
+    <div class="breadcrumb">Beranda / Panduan & Tarif</div>
+    <h1>Informasi Layanan, Persyaratan & Panduan Pasien</h1>
+
+    <div class="grid two">
+        <div class="facility-card">
+            <h3>Persyaratan Pasien & Berkas Kunjungan</h3>
+            <ol>
+                <li>Kartu Identitas (KTP/KIA).</li>
+                <li>Kartu BPJS Kesehatan jika menggunakan BPJS.</li>
+                <li>Surat rujukan jika diperlukan.</li>
+                <li>Bukti pendaftaran online.</li>
+            </ol>
+        </div>
+
+        <div class="facility-card">
+            <h3>Ketentuan Pembatalan & Kontak Bantuan</h3>
+            <p>Pembatalan antrean dapat dilakukan melalui menu Cek Antrean.</p>
+            <p>Pastikan pembatalan dilakukan sesuai ketentuan fasilitas kesehatan.</p>
+        </div>
+    </div>
+
+    <h2>Pertanyaan Umum (FAQ)</h2>
+    <details><summary>Bagaimana cara melakukan pendaftaran online?</summary><p>Pilih fasilitas kesehatan, poli tujuan, jadwal pelayanan, kemudian lengkapi data pasien.</p></details>
+    <details><summary>Apakah saya bisa membatalkan antrean?</summary><p>Ya, pembatalan dapat dilakukan melalui menu Cek Antrean.</p></details>
+    <details><summary>Bagaimana jika saya lupa nomor antrean?</summary><p>Gunakan menu pencarian antrean dengan NIK atau kode booking.</p></details>
+</section>
+
+<!-- LAYANAN TAMBAHAN -->
+<section class="container section" id="layanan">
+    <h1>Layanan Informasi & Fasilitas Kesehatan Tambahan</h1>
+
+    <div class="grid three">
+        <div class="facility-card"><h3>Tarif Pelayanan Kesehatan</h3><p>Informasi tarif pelayanan kesehatan.</p><a href="#panduan" class="btn-outline">Lihat Tarif →</a></div>
+        <div class="facility-card"><h3>Peta Lokasi Layanan Kesehatan</h3><p>Temukan lokasi fasilitas kesehatan.</p><a href="#katalog" class="btn-outline">Buka Peta Fasilitas →</a></div>
+        <div class="facility-card"><h3>Pendaftaran Calon Pengantin</h3><p>Informasi layanan kesehatan calon pengantin.</p><a href="#panduan" class="btn-outline">Lihat Persyaratan →</a></div>
+        <div class="facility-card"><h3>Rumah Sakit Rujukan Puskesmas</h3><p>Informasi rumah sakit rujukan.</p><a href="#katalog" class="btn-outline">Lihat Rumah Sakit →</a></div>
+        <div class="facility-card"><h3>Cek Data BPJS & SPM Pemda</h3><p>Informasi kepesertaan dan layanan.</p><a href="#panduan" class="btn-outline">Cek Informasi →</a></div>
+        <div class="facility-card"><h3>Skrining Kesehatan Mandiri</h3><p>Akses informasi pemeriksaan kesehatan.</p><a href="#panduan" class="btn-outline">Mulai Skrining →</a></div>
+    </div>
+</section>
+
+<!-- PENDAFTARAN -->
+<section class="container section" id="pendaftaran">
+    <div class="breadcrumb">Beranda / Pendaftaran Online</div>
+
+    <div class="steps">
+        <span class="done">1. Pilih Faskes</span>
+        <span class="done">2. Pilih Poli</span>
+        <span>3. Tanggal & Sesi</span>
+        <span>4. Data Pasien</span>
+        <span>5. Ringkasan</span>
+    </div>
+
+    <h1>Pilih Fasilitas Kesehatan</h1>
+    <div class="grid three">
+        <div class="facility-card">
+            <h3>RSUD dr. M. Soewandhie</h3>
+            <p>Rumah Sakit Umum Daerah</p>
+            <a href="#pilih-poli" class="btn-primary">Pilih Fasilitas →</a>
+        </div>
+        <div class="facility-card">
+            <h3>RSUD Bhakti Dharma Husada</h3>
+            <p>Rumah Sakit Umum Daerah</p>
+            <a href="#pilih-poli" class="btn-outline">Pilih Fasilitas →</a>
+        </div>
+        <div class="facility-card">
+            <h3>RSUD Eka Candrarini</h3>
+            <p>Rumah Sakit Umum Daerah</p>
+            <a href="#pilih-poli" class="btn-outline">Pilih Fasilitas →</a>
+        </div>
+    </div>
+</section>
+
+<!-- PILIH POLI -->
+<section class="container section" id="pilih-poli">
+    <div class="steps">
+        <span class="done">1. Pilih Faskes</span>
+        <span class="done">2. Pilih Poli</span>
+        <span>3. Tanggal & Sesi</span>
+        <span>4. Data Pasien</span>
+        <span>5. Ringkasan</span>
+    </div>
+
+    <h1>Pilih Poli / Klinik Tujuan</h1>
+    <p class="subtitle">RSUD dr. M. Soewandhie</p>
+
+    <div class="grid three">
+        <div class="facility-card"><h3>Poli Penyakit Dalam</h3><p>Pelayanan penyakit dalam</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Jantung</h3><p>Pelayanan jantung</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Anak</h3><p>Pelayanan kesehatan anak</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Mata</h3><p>Pemeriksaan mata</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Gigi</h3><p>Pemeriksaan gigi</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+        <div class="facility-card"><h3>Poli Bedah</h3><p>Pelayanan bedah</p><a href="#jadwal" class="btn-outline">Pilih Poli</a></div>
+    </div>
+</section>
+
+<!-- PILIH JADWAL -->
+<section class="container section" id="jadwal">
+    <div class="steps">
+        <span class="done">1. Pilih Faskes</span>
+        <span class="done">2. Pilih Poli</span>
+        <span class="done">3. Tanggal & Sesi</span>
+        <span>4. Data Pasien</span>
+        <span>5. Ringkasan</span>
+    </div>
+
+    <h1>Pilih Tanggal & Jadwal Pelayanan</h1>
+    <div class="notice">ⓘ Pilih tanggal dan sesi pelayanan yang masih tersedia.</div>
+
+    <h3>Desember 2026 — Tanggal Layanan Tersedia</h3>
+    <div class="date-grid">
+        <button>Sen, 07 Des</button>
+        <button class="selected">Sel, 08 Des</button>
+        <button>Rab, 09 Des</button>
+        <button>Kam, 10 Des</button>
+        <button>Jum, 11 Des</button>
+        <button>Sen, 14 Des</button>
+    </div>
+
+    <h3>Pilih Sesi Pelayanan</h3>
+    <div class="grid two">
+        <div class="facility-card">
+            <h3>Sesi Pagi</h3>
+            <p>08.00 – 11.00 WIB</p>
+            <a href="#data-pasien" class="btn-primary">Pilih Sesi</a>
+        </div>
+        <div class="facility-card">
+            <h3>Sesi Siang</h3>
+            <p>12.00 – 14.00 WIB</p>
+            <a href="#data-pasien" class="btn-outline">Pilih Sesi</a>
+        </div>
+    </div>
+</section>
+
+<!-- DATA PASIEN -->
+<section class="container section" id="data-pasien">
+    <div class="steps">
+        <span class="done">1. Pilih Faskes</span>
+        <span class="done">2. Pilih Poli</span>
+        <span class="done">3. Tanggal & Sesi</span>
+        <span class="done">4. Data Pasien</span>
+        <span>5. Ringkasan</span>
+    </div>
+
+    <h1>Formulir Data Pasien & Penjaminan</h1>
+
+    <div class="form-card">
+        <h3>1. Data Pribadi Pasien</h3>
+
+        <label>Nomor Induk Kependudukan (NIK)</label>
+        <input type="text" placeholder="Masukkan 16 digit NIK">
+
+        <label>Nama Lengkap Pasien</label>
+        <input type="text" placeholder="Masukkan nama lengkap">
+
+        <div class="grid two">
+            <div>
+                <label>Tanggal Lahir</label>
+                <input type="date">
+            </div>
+            <div>
+                <label>Nomor WhatsApp</label>
+                <input type="tel" placeholder="08xxxxxxxxxx">
+            </div>
+        </div>
+
+        <label>Jenis Kelamin</label>
+        <select><option>Pilih jenis kelamin</option><option>Laki-laki</option><option>Perempuan</option></select>
+
+        <label>Alamat Domisili</label>
+        <textarea placeholder="Masukkan alamat lengkap"></textarea>
+
+        <h3>2. Data Penjaminan Biaya</h3>
+        <div class="grid two">
+            <label class="radio-card"><input type="radio" name="jaminan"> BPJS Kesehatan</label>
+            <label class="radio-card"><input type="radio" name="jaminan"> Pasien Umum</label>
+        </div>
+
+        <label>Nomor Kartu BPJS</label>
+        <input type="text" placeholder="Masukkan nomor BPJS">
+
+        <label>Nomor Rujukan (Jika diperlukan)</label>
+        <input type="text" placeholder="Masukkan nomor rujukan">
+
+        <a href="#konfirmasi" class="btn-primary full">Periksa Data & Lanjutkan →</a>
+    </div>
+</section>
+
+<!-- RINGKASAN -->
+<section class="container section" id="konfirmasi">
+    <div class="steps">
+        <span class="done">1. Pilih Faskes</span>
+        <span class="done">2. Pilih Poli</span>
+        <span class="done">3. Tanggal & Sesi</span>
+        <span class="done">4. Data Pasien</span>
+        <span class="done">5. Ringkasan</span>
+    </div>
+
+    <h1>Ringkasan & Konfirmasi Pendaftaran</h1>
+
+    <div class="grid two">
+        <div class="facility-card">
+            <h3>Data Pasien</h3>
+            <p>Nama: Siti Aminah</p>
+            <p>NIK: 3578xxxxxxxxxxxx</p>
+            <p>Jenis Kelamin: Perempuan</p>
+            <p>Penjamin: BPJS Kesehatan</p>
+        </div>
+
+        <div class="ticket">
+            <small>NOMOR ANTREAN ANDA</small>
+            <h1>A-018</h1>
+            <p>RSUD dr. M. Soewandhie</p>
+            <p>Poli Penyakit Dalam</p>
+            <p>Senin, 08 Desember 2026</p>
+            <p>PagI (08.00 WIB)</p>
+        </div>
+    </div>
+
+    <div class="notice">
+        Pastikan seluruh informasi pendaftaran sudah benar sebelum melanjutkan.
+    </div>
+
+    <a href="#berhasil" class="btn-primary">Konfirmasi Pendaftaran →</a>
+</section>
+
+<!-- PENDAFTARAN BERHASIL -->
+<section class="container section" id="berhasil">
+    <div class="success-card">
+        <div class="success-icon">✓</div>
+        <h1>Pendaftaran Antrean Berhasil!</h1>
+        <p>Pendaftaran Anda berhasil dilakukan. Simpan nomor antrean untuk kunjungan.</p>
+
+        <div class="ticket">
+            <small>NOMOR ANTREAN ANDA</small>
+            <h1>A-018</h1>
+            <p>RSUD dr. M. Soewandhie</p>
+            <p>Poli Penyakit Dalam</p>
+            <p>Senin, 08 Desember 2026</p>
+            <p>Kode Booking: SBY-20261208-018</p>
+        </div>
+
+        <a href="#cek" class="btn-primary">Lihat Detail Tiket →</a>
+    </div>
+</section>
+
+<!-- CEK ANTREAN -->
+<section class="container section" id="cek">
+    <h1>Cek, Cetak Ulang & Kelola Antrean</h1>
+    <p class="subtitle">
+        Masukkan 16 digit NIK pasien atau kode booking untuk melihat status antrean.
+    </p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Nomor Induk Kependudukan (NIK) / Kode Booking">
+        <a href="#hasil" class="btn-primary">Cari Antrean →</a>
+    </div>
+
+    <h2>Hasil Pencarian</h2>
+    <div class="facility-card" id="hasil">
+        <div class="ticket">
+            <small>NOMOR ANTREAN ANDA</small>
+            <h1>A-018</h1>
+            <p>Fasilitas: RSUD dr. M. Soewandhie</p>
+            <p>Poli: Poli Penyakit Dalam</p>
+            <p>Tanggal: Senin, 08 Desember 2026</p>
+            <p>Status: <span class="tag">● Terdaftar</span></p>
+        </div>
+        <a href="#detail-tiket" class="btn-primary">Lihat Detail & QR Antrean →</a>
+        <a href="#batal" class="btn-danger">Batalkan Antrean</a>
+    </div>
+
+    <h2>Variasi State Hasil Pencarian</h2>
+    <div class="grid three">
+        <div class="facility-card center">
+            <span class="icon">⌕</span>
+            <h3>Belum Ada Data Antrean</h3>
+            <p>Periksa kembali NIK atau kode booking Anda.</p>
+        </div>
+        <div class="facility-card center">
+            <span class="icon">◷</span>
+            <h3>Memuat Jadwal & Kuota</h3>
+            <p>Sedang mengambil informasi antrean.</p>
+        </div>
+        <div class="facility-card center">
+            <span class="icon">⊗</span>
+            <h3>Gagal Memuat Layanan</h3>
+            <p>Terjadi kendala saat memuat data.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DETAIL TIKET -->
+<section class="container section" id="detail-tiket">
+    <h1>Detail Tiket Antrean Pasien</h1>
+
+    <div class="grid two">
+        <div class="ticket">
+            <small>NOMOR ANTREAN ANDA</small>
+            <h1>A-018</h1>
+            <p>Fasilitas: RSUD dr. M. Soewandhie</p>
+            <p>Poli: Poli Penyakit Dalam</p>
+            <p>Tanggal: Senin, 08 Desember 2026</p>
+            <p>Kode Booking: SBY-20261208-018</p>
+        </div>
+
+        <div class="facility-card">
+            <span class="tag">● Terverifikasi</span>
+            <h3>Siti Aminah</h3>
+            <p>NIK: 3578xxxxxxxxxxxx</p>
+            <p>Penjamin: BPJS Kesehatan</p>
+            <p>No. Telepon: 0812-xxxx-xxxx</p>
+            <p>Alamat: Surabaya Pusat</p>
+        </div>
+    </div>
+
+    <div class="notice">
+        <b>QR Kehadiran — SBY-20261208-018</b>
+        <p>Tunjukkan kode booking kepada petugas loket atau mesin antrean di fasilitas kesehatan.</p>
+    </div>
+
+    <button class="btn-primary" onclick="window.print()">Cetak Ulang Bukti →</button>
+    <a href="#batal" class="btn-danger">Batalkan Antrean</a>
+</section>
+
+<!-- PEMBATALAN -->
+<section class="container section" id="batal">
+    <div class="cancel-card">
+        <h2>⚠ Batalkan Antrean Kunjungan?</h2>
+        <p>Apakah Anda yakin ingin membatalkan antrean A-018 di RSUD dr. M. Soewandhie?</p>
+        <p>Jika Anda membatalkan antrean, nomor antrean tersebut tidak dapat digunakan kembali.</p>
+        <a href="#detail-tiket" class="btn-outline">Kembali</a>
+        <a href="#cek" class="btn-danger">Batalkan Antrean</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>e-Health Surabaya</h3>
+            <p>Portal resmi informasi dan pelayanan kesehatan Kota Surabaya.</p>
+        </div>
+        <div>
+            <h4>Pelayanan Kesehatan</h4>
+            <p>Pendaftaran Rumah Sakit</p>
+            <p>Pendaftaran Puskesmas</p>
+            <p>Cek & Cetak Antrean</p>
+        </div>
+        <div>
+            <h4>Informasi</h4>
+            <p>Panduan Pasien</p>
+            <p>Tarif Pelayanan</p>
+            <p>Kontak Bantuan</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Dinas Kesehatan Kota Surabaya. All Rights Reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
